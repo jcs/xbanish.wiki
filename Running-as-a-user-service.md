@@ -4,8 +4,7 @@
 # ~/.config/systemd/user/xbanish.service
 [Unit]
 Description=xbanish
-After=home.mount
-Requires=home.mount
+After=default.target
 
 [Service]
 Type=simple
@@ -15,7 +14,7 @@ StartLimitBurst=10
 RestartSec=30
 
 [Install]
-WantedBy=multi-user.target
+WantedBy=default.target
 ```
 
 ### Enable
