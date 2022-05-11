@@ -1,7 +1,7 @@
 ### Unit file
 
 ```bash
-# Ensure path for `xbanish` binary matches ExecStart line
+# Ensure path for `xbanish` binary matches ExecStart line in unit-file below
 which xbanish
 ```
 
