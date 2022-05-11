@@ -1,6 +1,11 @@
 ### Unit file
 
 ```bash
+# Ensure path for `xbanish` binary matches ExecStart line
+which xbanish
+```
+
+```bash
 # ~/.config/systemd/user/xbanish.service
 [Unit]
 Description=xbanish
@@ -20,6 +25,7 @@ WantedBy=default.target
 ### Enable
 
 ```bash
+systemctl reload-units
 systemctl --user enable xbanish
 ```
 
